@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>General Pharmacy - Online Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top">
+  <b>💊 General Pharmacy</b>
+  <input id="find" placeholder="Search medicines and health products">
+  <button id="cartBtn">🛒 Cart (<span id="count">0</span>)</button>
+  <a href="admin.html">Staff login</a>
+</div>
+<div class="hero"><h1>Your health, delivered</h1><p>Order everyday medicines and pay cash on delivery.</p></div>
+<div id="cats" class="chips"></div>
+<div id="products" class="cards shop"></div>
+<aside id="drawer" hidden>
+  <button id="close">✕ Close</button>
+  <h2>Your cart</h2>
+  <div id="items"></div>
+  <form id="checkout" class="stack">
+    <input name="customer" placeholder="Full name" required>
+    <input name="phone" type="tel" pattern="[0-9]{10}" placeholder="10-digit phone" required>
+    <input name="address" placeholder="Delivery address" required>
+    <button>Place order (Cash on delivery)</button>
+  </form>
+</aside>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+</body>
+</html>
